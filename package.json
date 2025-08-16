@@ -1,0 +1,22 @@
+{
+  "name": "saumyajit.github.io",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@fortawesome/fontawesome-free": "^7.0.0",
+    "bootstrap": "^5.3.7",
+    "isotope-layout": "^3.0.6",
+    "jquery": "^3.7.1",
+    "owl.carousel": "^2.3.4",
+    "typed.js": "^2.1.0",
+    "venobox": "^2.1.8"
+  }
+}
